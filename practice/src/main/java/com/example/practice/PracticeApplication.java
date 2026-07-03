@@ -1,13 +1,13 @@
-package com.example.fourth;
+package com.example.practice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class FourthApplication {
+public class PracticeApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(FourthApplication.class, args);
+		SpringApplication.run(PracticeApplication.class, args);
 	}
 
 }
